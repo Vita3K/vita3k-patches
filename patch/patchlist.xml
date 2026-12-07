@@ -694,6 +694,125 @@
 			<Line Type="bytes" Address="0x2F5D4A" Value="8042"/>
 		</PatchList>
 	</Metadata>
+
+	<!-- Wipeout 2048: Ultrawide 1280x544 (about 21:9). Needs a Vita3K build that presents frames with their own aspect ratio and the 960 wide touch layout. -->
+	<TitleID>
+		<ID>PCSC00006</ID>
+	</TitleID>
+	<Metadata Title="Wipeout 2048"
+						Name="Ultrawide 21:9"
+						Author="nishinji"
+						Note="Enable the Stretch the Display Area option. 3D is rendered 1280 wide, the 2D layer is centered."
+						PatchVer="1.0"
+						AppVer="1.04"
+						AppElf="eboot.bin"
+						NID="0xD4C31BD2">
+		<PatchList>
+			<Line Type="bytes" Address="0x1F1DC" Value="C4F2A043"/>
+			<Line Type="bytes" Address="0x21406" Value="40F20055"/>
+			<Line Type="bytes" Address="0x3EA5A" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0x722F0" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0x78726" Value="C4F2A041"/>
+			<Line Type="bytes" Address="0xDAC12" Value="C4F2A042"/>
+			<Line Type="bytes" Address="0xE3A88" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xE3AA0" Value="5FF4A060"/>
+			<Line Type="bytes" Address="0xEEDEA" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xEFDD0" Value="C4F2A047"/>
+			<Line Type="bytes" Address="0xF027C" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF1248" Value="C4F2A047"/>
+			<Line Type="bytes" Address="0xF136C" Value="C4F2A047"/>
+			<Line Type="bytes" Address="0xF1490" Value="C4F2A047"/>
+			<Line Type="bytes" Address="0xF15B4" Value="C4F2A047"/>
+			<Line Type="bytes" Address="0xF1770" Value="C4F2A045"/>
+			<Line Type="bytes" Address="0xF1C98" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF1EC4" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF202A" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF2AB0" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF315A" Value="C4F2A04C"/>
+			<Line Type="bytes" Address="0xF3876" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF40E2" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF5764" Value="C4F2A046"/>
+			<Line Type="bytes" Address="0xF6172" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF719E" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0xF88DA" Value="C4F2A046"/>
+			<Line Type="bytes" Address="0xF92E8" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0x1012D6" Value="C4F2A044"/>
+			<Line Type="bytes" Address="0x108E5A" Value="C4F2A041"/>
+			<Line Type="bytes" Address="0x123DB8" Value="C4F2A042"/>
+			<Line Type="bytes" Address="0x14F4C6" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0x166BEE" Value="40F20050"/>
+			<Line Type="bytes" Address="0x228CEE" Value="40F20050"/>
+			<Line Type="bytes" Address="0x229326" Value="40F20050"/>
+			<Line Type="bytes" Address="0x26AF78" Value="5FF4A061"/>
+			<Line Type="bytes" Address="0x2803EE" Value="40F20050"/>
+			<Line Type="bytes" Address="0x28312C" Value="5FF4A061"/>
+			<Line Type="bytes" Address="0x283196" Value="5FF4A060"/>
+			<Line Type="bytes" Address="0x2831D6" Value="5FF4A062"/>
+			<Line Type="bytes" Address="0x2831FE" Value="5FF4A060"/>
+			<Line Type="bytes" Address="0x28323E" Value="5FF4A062"/>
+			<Line Type="bytes" Address="0x283266" Value="5FF4A060"/>
+			<Line Type="bytes" Address="0x2832A6" Value="5FF4A063"/>
+			<Line Type="bytes" Address="0x2838BA" Value="5FF4A06E"/>
+			<Line Type="bytes" Address="0x283A7C" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0x28469C" Value="C4F2A040"/>
+			<Line Type="bytes" Address="0x2846B4" Value="5FF4A060"/>
+			<Line Type="bytes" Address="0x2B3274" Value="C4F2A041"/>
+			<Line Type="bytes" Address="0x2B328A" Value="5FF4A060"/>
+			<Line Type="bytes" Address="0x2C3D80" Value="5FF4A062"/>
+			<Line Type="bytes" Address="0x2F539C" Value="5FF4A061"/>
+			<Line Type="bytes" Address="0x2F5464" Value="5FF4A062"/>
+			<Line Type="bytes" Address="0x35D4A0" Value="5FF4A062"/>
+			<Line Type="bytes" Address="0x35D594" Value="5FF4A061"/>
+			<Line Type="bytes" Address="0x35DD7C" Value="5FF4A063"/>
+			<Line Type="bytes" Address="0x35E0BC" Value="5FF4A063"/>
+			<Line Type="bytes" Address="0x2F223A" Value="20F215BE"/>
+			<Line Type="bytes" Address="0x424870" Value="00050000"/>
+			<Line Type="bytes" Address="0x424878" Value="D0040000"/>
+			<Line Type="bytes" Address="0x424880" Value="D0040000"/>
+			<Line Type="bytes" Address="0x424888" Value="B0040000"/>
+			<Line Type="bytes" Address="0x424890" Value="B0040000"/>
+			<Line Type="bytes" Address="0x424898" Value="80040000"/>
+			<Line Type="bytes" Address="0x4248A0" Value="50040000"/>
+			<Line Type="bytes" Address="0x4248A8" Value="50040000"/>
+			<Line Type="bytes" Address="0x4248B0" Value="00040000"/>
+			<Line Type="bytes" Address="0x4248B8" Value="D0030000"/>
+			<Line Type="bytes" Address="0x4248C0" Value="D0030000"/>
+			<Line Type="bytes" Address="0x4248C8" Value="B0030000"/>
+			<Line Type="bytes" Address="0x4248D0" Value="B0030000"/>
+			<Line Type="bytes" Address="0x4248D8" Value="50030000"/>
+			<Line Type="bytes" Address="0x4248E0" Value="50030000"/>
+			<Line Type="bytes" Address="1:0x195260" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195268" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195270" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195344" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x19534C" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x19560C" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195614" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x1956DC" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x1956E4" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195744" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195854" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195888" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x195924" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FBE4" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FBEC" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FC28" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FC30" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FC6C" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FC74" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FFBC" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FFC4" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x45FFFC" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x460004" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x46003C" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x460044" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x460110" Value="00050000"/>
+			<Line Type="bytes" Address="1:0x72D0" Value="97961640"/>
+			<Line Type="bytes" Address="1:0x1A0924" Value="0000A044"/>
+			<Line Type="bytes" Address="1:0x1AAE9C" Value="0000A044"/>
+			<Line Type="bytes" Address="0x512E68" Value="00F90F2A50F8441C40F20002C4F2A04291420BD190ED002A40F20001C3F6806102EE901A32EE222A80ED002ADFF5D3B9"/>
+		</PatchList>
+	</Metadata>
 	<TitleID>
 		<ID>PCSA00015</ID>
 	</TitleID>
