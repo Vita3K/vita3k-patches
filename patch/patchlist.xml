@@ -38,6 +38,41 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- Attack on Titan 2 -->
+	<TitleID>
+		<ID>PCSG01102</ID>
+	</TitleID>
+	<Metadata Title="進撃の巨人2"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x8A124BFA">
+		<PatchList>
+			<Line Type="bytes" Address="0x12ED52" Value="0x0464"/>
+			<Line Type="bytes" Address="0x12EDE0" Value="0x0464"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Berserk and the Band of the Hawk -->
+	<TitleID>
+		<ID>PCSG00943</ID>
+	</TitleID>
+	<Metadata Title="ベルセルク無双"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x3953C1C2">
+		<PatchList>
+			<Line Type="bytes" Address="0x10DDC" Value="0x8264"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Call of Duty Black Ops: Declassified -->
 	<TitleID>
 		<ID>PCSB00232</ID>
@@ -54,6 +89,191 @@
 						NID="0x3B514F80">
 		<PatchList>
 			<Line Type="bytes" Address="0x176F8A" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Catherine: Full Body -->
+	<TitleID>
+		<ID>PCSG01179</ID>
+	</TitleID>
+	<Metadata Title="キャサリン・フルボディ"
+						Name="3夜目・ステージ6のフリーズ修正"
+						Author="gabew100"
+						Note="作者：gabew100。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x938F5BC6">
+		<PatchList>
+			<Line Type="bytes" Address="0x320F12" Value="0x18F0010F06D028F001082AF04C5A54F8045CD4E7201C40F057FE282015F0E1F8051C0021282219F1E0EE281D311C182219F1E4EE301C29F02EFEE861002C02D0201C40F03AFEA4F17C00816F09B169620D62856714B1201C40F036FE47F63070C8F28010016911F0007006D011F0807003D0281C02F025FE00BF"/>
+			<Line Type="bytes" Address="0x3211EC" Value="0x15F0010F06D025F0010526F04C5657F8048CBFE7381C40F0EAFC2C2014F074FF041C00212C2219F174ED14F1200040F07DFC201D4946182219F172ED484629F061F8E061002F02D0381C40F0C9FCA7F17400016F09B1A1624C62046717B1381C40F0C5FC47F63070C8F28010016911F0007006D011F0807003D0201C02F0ABFC00BF"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="キャサリン・フルボディ"
+						Name="3夜目・ステージ6のフリーズ修正"
+						Author="gabew100"
+						Note="作者：gabew100。"
+						PatchVer="1.0"
+						AppVer="1.03"
+						AppElf="eboot.bin"
+						NID="0x193F08A5">
+		<PatchList>
+			<Line Type="bytes" Address="0x3215A6" Value="0x18F0010F06D028F001082AF04C5A54F8045CD4E7201C40F057FE282015F0E1F8051C0021282219F112EF281D311C182219F116EF301C29F02EFEE861002C02D0201C40F03AFEA4F17C00816F09B169620D62856714B1201C40F036FE47F63070C8F28010016911F0007006D011F0807003D0281C02F025FE00BF"/>
+			<Line Type="bytes" Address="0x321880" Value="0x15F0010F06D025F0010526F04C5657F8048CBFE7381C40F0EAFC2C2014F074FF041C00212C2219F1A6ED14F1200040F07DFC201D4946182219F1A4ED484629F061F8E061002F02D0381C40F0C9FCA7F17400016F09B1A1624C62046717B1381C40F0C5FC47F63070C8F28010016911F0007006D011F0807003D0201C02F0ABFC00BF"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Cross Ange: Tenshi to Ryuu no Rondo tr. -->
+	<TitleID>
+		<ID>PCSG00597</ID>
+	</TitleID>
+	<Metadata Title="クロスアンジュ 天使と竜の輪舞tr."
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x5AB0EFEF">
+		<PatchList>
+			<Line Type="bytes" Address="0x450C" Value="0x0120"/>
+			<Line Type="bytes" Address="0x4F08" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Danganronpa 1-2 Reload -->
+	<TitleID>
+		<ID>PCSG00202</ID>
+	</TitleID>
+	<Metadata Title="ダンガンロンパ１・２ Reload"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xCD9F0072">
+		<PatchList>
+			<Line Type="bytes" Address="0x13E6A8" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Dynasty Warriors 8 Empires -->
+	<TitleID>
+		<ID>PCSG00452</ID>
+	</TitleID>
+	<Metadata Title="真・三國無双７ Empires"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xD212865A">
+		<PatchList>
+			<Line Type="bytes" Address="0x80B8C2" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Dynasty Warriors 8 Empires: Free Alliances Version -->
+	<TitleID>
+		<ID>PCSG00453</ID>
+	</TitleID>
+	<Metadata Title="真・三國無双７ Empires 共闘版"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x72EC370A">
+		<PatchList>
+			<Line Type="bytes" Address="0x80D096" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Dynasty Warriors 8: Xtreme Legends Complete Edition -->
+	<TitleID>
+		<ID>PCSG00251</ID>
+	</TitleID>
+	<Metadata Title="真・三國無双７ with 猛将伝"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x1D536E7D">
+		<PatchList>
+			<Line Type="bytes" Address="0x5BE4D0" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Dynasty Warriors: Gundam Reborn -->
+	<TitleID>
+		<ID>PCSG00278</ID>
+	</TitleID>
+	<Metadata Title="真・ガンダム無双"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.02"
+						AppElf="eboot.bin"
+						NID="0xA11EFD23">
+		<PatchList>
+			<Line Type="bytes" Address="0xAA840" Value="0x2263"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Dynasty Warriors Next -->
+	<TitleID>
+		<ID>PCSG00002</ID>
+	</TitleID>
+	<Metadata Title="真・三國無双 NEXT"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xD435C398">
+		<PatchList>
+			<Line Type="bytes" Address="0x25ED26" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Exstetra -->
+	<TitleID>
+		<ID>PCSG00196</ID>
+	</TitleID>
+	<Metadata Title="世界を支える運命のRPG エクステトラ"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x54B1D959">
+		<PatchList>
+			<Line Type="bytes" Address="0x3F4" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Fate/Extella Link -->
+	<TitleID>
+		<ID>PCSG01091</ID>
+	</TitleID>
+	<Metadata Title="Fate/EXTELLA LINK"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x397D611B">
+		<PatchList>
+			<Line Type="bytes" Address="0x6C7F6A" Value="0x012000BF"/>
 		</PatchList>
 	</Metadata>
 
@@ -78,7 +298,7 @@
 	<TitleID>
 		<ID>PCSG00074</ID>
 	</TitleID>
-	<Metadata Title="Hatsune Miku: Project Diva f"
+	<Metadata Title="初音ミク -Project DIVA- f"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -91,8 +311,8 @@
 			<Line Type="bytes" Address="0x12814" Value="F7EE000A"/>
 		</PatchList>
 	</Metadata>
-	<Metadata Title="Hatsune Miku: Project Diva f"
-						Name="Skip intro"
+	<Metadata Title="初音ミク -Project DIVA- f"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -127,7 +347,7 @@
 	<TitleID>
 		<ID>PCSG00205</ID>
 	</TitleID>
-	<Metadata Title="Hatsune Miku: Project Diva F 2nd"
+	<Metadata Title="初音ミク -Project DIVA- F 2nd"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -140,8 +360,8 @@
 			<Line Type="bytes" Address="0xAABA" Value="F7EE000A"/>
 		</PatchList>
 	</Metadata>
-	<Metadata Title="Hatsune Miku: Project Diva F 2nd"
-						Name="Skip intro"
+	<Metadata Title="初音ミク -Project DIVA- F 2nd"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -159,7 +379,7 @@
 	<TitleID>
 		<ID>PCSG00683</ID>
 	</TitleID>
-	<Metadata Title="Hatsune Miku: Project Diva X"
+	<Metadata Title="初音ミク -Project DIVA- X"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -172,8 +392,8 @@
 			<Line Type="bytes" Address="0x3996E" Value="F7EE000A"/>
 		</PatchList>
 	</Metadata>
-	<Metadata Title="Hatsune Miku: Project Diva X"
-						Name="Skip intro"
+	<Metadata Title="初音ミク -Project DIVA- X"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -192,16 +412,67 @@
 	<TitleID>
 		<ID>PCSG00756</ID>
 	</TitleID>
-	<Metadata Title="I am Setsuna"
+	<Metadata Title="いけにえと雪のセツナ"
 						Name="60FPS"
 						Author=""
-						Note=""
+						Note="VBlankの調整により、FPSを変更可能。"
 						PatchVer="1.0"
 						AppVer="1.00"
 						AppElf="eboot.bin"
 						NID="0x89B603C7">
 		<PatchList>
 			<Line Type="bytes" Address="0x186F4" Value="010000E3"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- IA/VT Colorful -->
+	<TitleID>
+		<ID>PCSG00355</ID>
+	</TitleID>
+	<Metadata Title="IA/VT -COLORFUL-"
+						Name="60FPS"
+						Author="VitaGrafix"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x21A1D3A9">
+		<PatchList>
+			<Line Type="bytes" Address="0xD3C98" Value="0x4FF03C00"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- J-Stars Victory VS -->
+	<TitleID>
+		<ID>PCSG00300</ID>
+	</TitleID>
+	<Metadata Title="Jスターズ ビクトリーバーサス"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x5D30DC43">
+		<PatchList>
+			<Line Type="bytes" Address="0x28C5E8" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- J-Stars Victory VS (AR Demo) -->
+	<TitleID>
+		<ID>PCSG00312</ID>
+	</TitleID>
+	<Metadata Title="ジェイスターズ ビクトリーバーサス AR体験版"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x3E38B4C2">
+		<PatchList>
+			<Line Type="bytes" Address="0xE14E8" Value="0x0120"/>
 		</PatchList>
 	</Metadata>
 
@@ -260,10 +531,10 @@
 	<TitleID>
 		<ID>PCSG00040</ID>
 	</TitleID>
-	<Metadata Title="Kidou Senshi Gundam Seed: Battle Destiny"
+	<Metadata Title="機動戦士ガンダムSEED BATTLE DESTINY"
 						Name="60FPS"
 						Author=""
-						Note=""
+						Note="VBlankの調整により、FPSを変更可能。"
 						PatchVer="1.0"
 						AppVer="1.01"
 						AppElf="eboot.bin"
@@ -273,11 +544,96 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- Kono Uta ga Owattara: When This Song Is Over -->
+	<TitleID>
+		<ID>PCSG00345</ID>
+	</TitleID>
+	<Metadata Title="この歌が終わったら - When this song is over -"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x121DA81A">
+		<PatchList>
+			<Line Type="bytes" Address="0x628" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Love Live! School Idol Paradise Vol. 1: Printemps -->
+	<TitleID>
+		<ID>PCSG00422</ID>
+	</TitleID>
+	<Metadata Title="ラブライブ！ School idol paradise Vol.1 Printemps"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xBC2C8E42">
+		<PatchList>
+			<Line Type="bytes" Address="0xB3C" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Love Live! School Idol Paradise Vol. 2: BiBi -->
+	<TitleID>
+		<ID>PCSG00423</ID>
+	</TitleID>
+	<Metadata Title="ラブライブ！ School idol paradise Vol.2 BiBi"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x99EC14EB">
+		<PatchList>
+			<Line Type="bytes" Address="0xB3C" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Love Live! School Idol Paradise Vol. 3: lily white -->
+	<TitleID>
+		<ID>PCSG00424</ID>
+	</TitleID>
+	<Metadata Title="ラブライブ！ School idol paradise Vol.3 lily white"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xB2DC0590">
+		<PatchList>
+			<Line Type="bytes" Address="0xB3C" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Lovely x Cation 1 & 2 -->
+	<TitleID>
+		<ID>PCSG00556</ID>
+	</TitleID>
+	<Metadata Title="LOVELY×CATION 1&amp;2"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xC5EC3415">
+		<PatchList>
+			<Line Type="bytes" Address="0x9CC" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Mahouka Koukou no Rettousei: Out of Order -->
 	<TitleID>
 		<ID>PCSG00456</ID>
 	</TitleID>
-	<Metadata Title="Mahouka Koukou no Rettousei: Out of Order"
+	<Metadata Title="魔法科高校の劣等生 Out of Order"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -290,14 +646,118 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- Manga-Ka-Keru -->
+	<TitleID>
+		<ID>PCSG00340</ID>
+	</TitleID>
+	<Metadata Title="マンガ・カ・ケール"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xDD1941F8">
+		<PatchList>
+			<Line Type="bytes" Address="0x22C7D0" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Metal Gear Solid 2: Sons of Liberty HD Edition -->
+	<TitleID>
+		<ID>PCSG00080</ID>
+	</TitleID>
+	<Metadata Title="Metal Gear Solid 2 HD Edition"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="MGS2.self"
+						NID="0x9D4080B9">
+		<PatchList>
+			<Line Type="bytes" Address="0x559ABE" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="Metal Gear Solid 2 HD Edition"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x9D4080B9">
+		<PatchList>
+			<Line Type="bytes" Address="0x559ABE" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Metal Gear Solid 3: Snake Eater HD Edition -->
+	<TitleID>
+		<ID>PCSG00081</ID>
+	</TitleID>
+	<Metadata Title="Metal Gear Solid 3 HD Edition"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="MGS3.self"
+						NID="0xC1967BAF">
+		<PatchList>
+			<Line Type="bytes" Address="0x539F3E" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="Metal Gear Solid 3 HD Edition"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xC1967BAF">
+		<PatchList>
+			<Line Type="bytes" Address="0x539F3E" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Metal Gear Solid HD Collection -->
+	<TitleID>
+		<ID>PCSG00035</ID>
+	</TitleID>
+	<Metadata Title="Metal Gear Solid HD Edition"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="MGS2.self"
+						NID="0x7A33D23D">
+		<PatchList>
+			<Line Type="bytes" Address="0x5594AE" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="Metal Gear Solid HD Edition"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="MGS3.self"
+						NID="0x46A8F311">
+		<PatchList>
+			<Line Type="bytes" Address="0x53995A" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Miracle Girls Festival -->
 	<TitleID>
 		<ID>PCSG00610</ID>
 	</TitleID>
 	<Metadata Title="Miracle Girls Festival"
 						Name="60FPS"
-						Author=""
-						Note=""
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
 						PatchVer="1.0"
 						AppVer="1.00"
 						AppElf="eboot.bin"
@@ -305,6 +765,164 @@
 		<PatchList>
 			<Line Type="bytes" Address="0x4E384" Value="0x0120"/>
 			<Line Type="bytes" Address="0x4E4E0" Value="F7EE000A"/>
+			<Line Type="bytes" Address="0x5075E" Value="00BF00BF"/>
+			<Line Type="bytes" Address="0x5077E" Value="08E0"/>
+			<Line Type="bytes" Address="0x53DA8" Value="00BF00BF"/>
+			<Line Type="bytes" Address="0x53DC8" Value="08E0"/>
+			<Line Type="bytes" Address="0x54A8E" Value="00BF00BF"/>
+			<Line Type="bytes" Address="0x54AAE" Value="08E0"/>
+			<Line Type="bytes" Address="0x560B4" Value="00BF00BF"/>
+			<Line Type="bytes" Address="0x560D4" Value="08E0"/>
+			<Line Type="bytes" Address="0x644E2" Value="2AF06EB8"/>
+			<Line Type="bytes" Address="0x65578" Value="29F023F8"/>
+			<Line Type="bytes" Address="0x655AE" Value="29F008F8"/>
+			<Line Type="bytes" Address="0x8E34C" Value="0A68013A09D4022A07DC70B54FF000033AB9CE69D6ED001A69E04FF000020260"/>
+			<Line Type="bytes" Address="0x8E36C" Value="70474C694D688B68AB4288BF002304EB43046BB134F9026C00EE906AF8EEE00A"/>
+			<Line Type="bytes" Address="0x8E38C" Value="F4EE400AF1EE10FA02DB013B023CF0E7AB420DDAB4F9006001EE106AB8EEC11A"/>
+			<Line Type="bytes" Address="0x8E3AC" Value="B4EE401AF1EE10FA04DA01330234EFE7013B39E038D0BBB334F9026C00EE906A"/>
+			<Line Type="bytes" Address="0x8E3CC" Value="F8EEE00A30EE602A71EE602AC2EE222A8B6000F02FF8B0EE613A013B00F02AF8"/>
+			<Line Type="bytes" Address="0x8E3EC" Value="F0EE083A32EEA24A34EE634A62EEA24A24EE244A31EEC33A012A12D08E6906EB"/>
+			<Line Type="bytes" Address="0x8E40C" Value="830696ED005AD6ED015AF7EE003A32EEE36A25EE065A05EEA25A25EE065A45EE"/>
+			<Line Type="bytes" Address="0x8E42C" Value="021A44EE031A02E08B6000F003F8C0ED001A70BD0E69F60705D1CE6906EB8306"/>
+			<Line Type="bytes" Address="0x8E44C" Value="D6ED001A70470E6A36F8136001EE906AF2EE611A70472DE9F0472DED048B84B0"/>
+			<Line Type="bytes" Address="0x8E46C" Value="0F4690465FEA030900F08A80FDEEC00A10EE90AA2AF0010A00EE90AAF8EEE00A"/>
+			<Line Type="bytes" Address="0x8E48C" Value="30EE609A00F081F8F6EE000A29EE209AB5EE409AF1EE10FA72DD0FF2A01020F9"/>
+			<Line Type="bytes" Address="0x8E4AC" Value="8D8760F98D82E0F9AFCCC0EF50E03E4645464C460AF1020A033C55DB00220392"/>
+			<Line Type="bytes" Address="0x8E4CC" Value="684600F06BF800F069F800F067F826F98F0796ED021ADDED031A2DF98F2A02FF"/>
+			<Line Type="bytes" Address="0x8E4EC" Value="786106EF6A6D22EF404D26EF406DE4FF4809E6FF482940EFEC0D42EFEC2D60EF"/>
+			<Line Type="bytes" Address="0x8E50C" Value="EC0D62EFEC2DA0FFE845A2FFE865F9FF4407F9FF462740FFA10D42FFA32D40FF"/>
+			<Line Type="bytes" Address="0x8E52C" Value="A20DF8FF201060FFA11EF4FF612C56FF5421F9FF6207C7EF504FC5EF546F60FF"/>
+			<Line Type="bytes" Address="0x8E54C" Value="E44E60FFE66E6EFFE6E864EFB54164FFA44AF4FF644C52EFF421A2FFC90106F9"/>
+			<Line Type="bytes" Address="0x8E56C" Value="8D0786F90D18A7E76EEFAFE86EEFBEEB1EEE900BAAF1020A082801DB00F005F8"/>
+			<Line Type="bytes" Address="0x8E58C" Value="04B0BDEC048BBDE8F08740B5384645464E4600F003F8013EFBD140BD01B500EE"/>
+			<Line Type="bytes" Address="0x8E5AC" Value="10AAB8EEC00A2946FFF7CAFE2435BDE801400430704710B52DED048A0446FDEE"/>
+			<Line Type="bytes" Address="0x8E5CC" Value="C00A10EE900A20F0010000EE900AB8EEE08A70EE488A2046B0EE480A216E8847"/>
+			<Line Type="bytes" Address="0x8E5EC" Value="F5EE408AF1EE10FA1BDDB0EE409AB0EE000A30EE080A2046216E884730EE490A"/>
+			<Line Type="bytes" Address="0x8E60C" Value="F0EEC00AB4EE001AF4EE410AF1EE10FA05DCF6EE000A68EEA08A00EE289AB0EE"/>
+			<Line Type="bytes" Address="0x8E62C" Value="490ABDEC048A10BD0000000000000000000000000000FFF70EBF00BF83F9223E"/>
+			<Line Type="bytes" Address="0x8E64C" Value="DB0FC94000000000000000800000000000000000DB0F4940DB0F4940DB0F4940"/>
+			<Line Type="bytes" Address="0x8E66C" Value="000000000000404B"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Natural Doctrine -->
+	<TitleID>
+		<ID>PCSG00111</ID>
+	</TitleID>
+	<Metadata Title="NAtURAL DOCtRINE"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x61110337">
+		<PatchList>
+			<Line Type="bytes" Address="0x22BFE8" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Nelke & the Legendary Alchemists: Ateliers of the New World -->
+	<TitleID>
+		<ID>PCSG01223</ID>
+	</TitleID>
+	<Metadata Title="ネルケと伝説の錬金術士たち ～新たな大地のアトリエ～"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.06"
+						AppElf="eboot.bin"
+						NID="0x12B8EB7E">
+		<PatchList>
+			<Line Type="bytes" Address="0x261F92" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- New Little King's Story -->
+	<TitleID>
+		<ID>PCSG00034</ID>
+	</TitleID>
+	<Metadata Title="王と魔王と７人の姫君たち ～新・王様物語～"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x5B3461F3">
+		<PatchList>
+			<Line Type="bytes" Address="0x2A75BA" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Nights of Azure 2: Bride of the New Moon -->
+	<TitleID>
+		<ID>PCSG00986</ID>
+	</TitleID>
+	<Metadata Title="よるのないくに２ ～新月の花嫁～"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x7B7ABFD9">
+		<PatchList>
+			<Line Type="bytes" Address="0x343BDA" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Oddworld: Munch's Oddysee HD -->
+	<TitleID>
+		<ID>PCSB00275</ID>
+		<ID>PCSE00369</ID>
+	</TitleID>
+	<Metadata Title="Oddworld: Munch's Oddysee HD"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.02"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x10ECEE" Value="t1_mov(1, 4 - 1)"/>
+			<Line Type="bytes" Address="0x269490" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- One Piece: Pirate Warriors 2 -->
+	<TitleID>
+		<ID>PCSG00142</ID>
+	</TitleID>
+	<Metadata Title="ワンピース 海賊無双２"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x475B9800">
+		<PatchList>
+			<Line Type="bytes" Address="0x331A" Value="0x6264"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- One Piece: Pirate Warriors 3 -->
+	<TitleID>
+		<ID>PCSG00544</ID>
+	</TitleID>
+	<Metadata Title="ワンピース 海賊無双３"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x7BC395B0">
+		<PatchList>
+			<Line Type="bytes" Address="0xD59E" Value="0x6064"/>
 		</PatchList>
 	</Metadata>
 
@@ -313,7 +931,7 @@
 		<ID>PCSE01274</ID>
 	</TitleID>
 	<Metadata Title="Persona 3 Dancing"
-						Name="Intro skip"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -324,13 +942,28 @@
 			<Line Type="bytes" Address="0x1980F2" Value="0x00BF"/>
 		</PatchList>
 	</Metadata>
+	<TitleID>
+		<ID>PCSG01031</ID>
+	</TitleID>
+	<Metadata Title="ペルソナ３ ダンシング・ムーンナイト"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x6483938E">
+		<PatchList>
+			<Line Type="bytes" Address="0x1E8462" Value="0x012000BF"/>
+		</PatchList>
+	</Metadata>
 
 	<!-- Persona 4 Dancing -->
 	<TitleID>
 		<ID>PCSE00764</ID>
 	</TitleID>
 	<Metadata Title="Persona 4 Dancing"
-						Name="Intro skip"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -341,21 +974,19 @@
 			<Line Type="bytes" Address="0x126F04" Value="0x00BF"/>
 		</PatchList>
 	</Metadata>
-
-	<!-- Persona 5 Dancing -->
 	<TitleID>
-		<ID>PCSE01275</ID>
+		<ID>PCSG00364</ID>
 	</TitleID>
-	<Metadata Title="Persona 5 Dancing"
-						Name="Intro skip"
-						Author=""
-						Note=""
+	<Metadata Title="ペルソナ４ ダンシング・オールナイト"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
 						PatchVer="1.0"
 						AppVer="1.00"
 						AppElf="eboot.bin"
-						NID="">
+						NID="0x93706D91">
 		<PatchList>
-			<Line Type="bytes" Address="0x19BC66" Value="0x00BF"/>
+			<Line Type="bytes" Address="0x1656A8" Value="0x012000BF"/>
 		</PatchList>
 	</Metadata>
 
@@ -365,7 +996,7 @@
 		<ID>PCSE00120</ID>
 	</TitleID>
 	<Metadata Title="Persona 4 Golden"
-						Name="Skip intro"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -379,8 +1010,8 @@
 	<TitleID>
 		<ID>PCSG00563</ID>
 	</TitleID>
-	<Metadata Title="Persona 4 Golden"
-						Name="Skip intro"
+	<Metadata Title="ペルソナ４ ザ・ゴールデン"
+						Name="オープニングを飛ばす"
 						Author=""
 						Note=""
 						PatchVer="1.0"
@@ -389,6 +1020,126 @@
 						NID="0x8C503A79">
 		<PatchList>
 			<Line Type="bytes" Address="0x243E94" Value="0x00BF"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="ペルソナ４ ザ・ゴールデン"
+						Name="フィールドのモーションブラーを消す"
+						Author="nishinji"
+						Note="フィールド用のブラー（field/F_BLUR.EPL）を作らせない。イベントシーンのブラーは残る。ゲーム内で確認済み。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x8C503A79">
+		<PatchList>
+			<Line Type="bytes" Address="0x6651E" Value="0x45E0"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSG00004</ID>
+	</TitleID>
+	<Metadata Title="ペルソナ４ ザ・ゴールデン"
+						Name="フィールドのモーションブラーを消す"
+						Author="nishinji"
+						Note="フィールド用のブラー（field/F_BLUR.EPL）を作らせない。イベントシーンのブラーは残る。ゲーム内で確認済み。"
+						PatchVer="1.0"
+						AppVer="1.01"
+						AppElf="eboot.bin"
+						NID="0x8C503A79">
+		<PatchList>
+			<Line Type="bytes" Address="0x6651E" Value="0x45E0"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Persona 5 Dancing -->
+	<TitleID>
+		<ID>PCSE01275</ID>
+	</TitleID>
+	<Metadata Title="Persona 5 Dancing"
+						Name="オープニングを飛ばす"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x19BC66" Value="0x00BF"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSG01030</ID>
+	</TitleID>
+	<Metadata Title="ペルソナ５ ダンシング・スターナイト"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xF8F5B643">
+		<PatchList>
+			<Line Type="bytes" Address="0x1EC032" Value="0x012000BF"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Phantasy Star Nova -->
+	<TitleID>
+		<ID>PCSG00351</ID>
+	</TitleID>
+	<Metadata Title="ファンタシースター ノヴァ"
+						Name="ブルームを20%に弱める"
+						Author="stiben7"
+						Note="作者：stiben7。ブルームのパッチは1つだけ有効にすること。"
+						PatchVer="1.0"
+						AppVer="1.05"
+						AppElf="eboot.bin"
+						NID="0xADCF21BE">
+		<PatchList>
+			<Line Type="bytes" Address="0xF40920" Value="0xD0ED010AB4EE0A1A60EE810AB7EE000A30EE600A3EF775B6"/>
+			<Line Type="bytes" Address="0xA7F61A" Value="0xC1F081B100BF00BF"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="ファンタシースター ノヴァ"
+						Name="ブルームを50%に弱める"
+						Author="stiben7"
+						Note="作者：stiben7。ブルームのパッチは1つだけ有効にすること。"
+						PatchVer="1.0"
+						AppVer="1.05"
+						AppElf="eboot.bin"
+						NID="0xADCF21BE">
+		<PatchList>
+			<Line Type="bytes" Address="0xF40920" Value="0xD0ED010AB6EE001A60EE810AB7EE000A30EE600A3EF775B6"/>
+			<Line Type="bytes" Address="0xA7F61A" Value="0xC1F081B100BF00BF"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="ファンタシースター ノヴァ"
+						Name="ブルームを消す"
+						Author="stiben7"
+						Note="作者：stiben7。ブルームのパッチは1つだけ有効にすること。"
+						PatchVer="1.0"
+						AppVer="1.05"
+						AppElf="eboot.bin"
+						NID="0xADCF21BE">
+		<PatchList>
+			<Line Type="bytes" Address="0xA7F61A" Value="0xB7EE000A70EE400A"/>
+		</PatchList>
+	</Metadata>
+	<Metadata Title="ファンタシースター ノヴァ"
+						Name="右スティックの感度を65%にする"
+						Author="stiben7"
+						Note="作者：stiben7。60FPSパッチ用。"
+						PatchVer="1.0"
+						AppVer="1.05"
+						AppElf="eboot.bin"
+						NID="0xADCF21BE">
+		<PatchList>
+			<Line Type="bytes" Address="0xB1CC2E" Value="0xA821"/>
+			<Line Type="bytes" Address="0xB1CC30" Value="0x00FB01FE"/>
+			<Line Type="bytes" Address="0xB1CC38" Value="0x00BF00BF00BF00BF00BF00BF00BF"/>
+			<Line Type="bytes" Address="0xB1CC5A" Value="0xA821"/>
+			<Line Type="bytes" Address="0xB1CC64" Value="0xA9F82630"/>
+			<Line Type="bytes" Address="0xB1CC68" Value="0x00FB01F3"/>
+			<Line Type="bytes" Address="0xB1CC6C" Value="0x00BF00BF00BF00BF00BF00BF"/>
 		</PatchList>
 	</Metadata>
 
@@ -425,11 +1176,28 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- Psycho-Pass: Mandatory Happiness -->
+	<TitleID>
+		<ID>PCSG00801</ID>
+	</TitleID>
+	<Metadata Title="PSYCHO-PASS サイコパス 選択なき幸福"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x59D5A19D">
+		<PatchList>
+			<Line Type="bytes" Address="0x4DDBE" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Puella Magi Madoka Magica: The Battle Pentagram -->
 	<TitleID>
 		<ID>PCSG00214</ID>
 	</TitleID>
-	<Metadata Title="Puella Magi Madoka Magica: The Battle Pentagram"
+	<Metadata Title="劇場版 魔法少女まどか☆マギカ The Battle Pentagram"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -442,43 +1210,78 @@
 		</PatchList>
 	</Metadata>
 
-	<!-- Sly Cooper and the Thievius Raccoonus (EU) -->
+	<!-- Ryu ga Gotoku Ishin! Free App for PlayStation Vita -->
 	<TitleID>
-		<ID>PCSF00269</ID>
+		<ID>PCSG00275</ID>
 	</TitleID>
-	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+	<Metadata Title="龍が如く 維新！ 無料アプリ for PlayStation®Vita"
 						Name="60FPS"
-						Author=""
-						Note=""
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
 						PatchVer="1.0"
-						AppVer="1.00"
+						AppVer="1.01"
 						AppElf="eboot.bin"
-						NID="">
+						NID="0x7D65321F">
 		<PatchList>
-			<Line Type="bytes" Address="0x10C04C" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-	<TitleID>
-		<ID>PCSF00338</ID>
-	</TitleID>
-	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="Sly1.self"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x10C04C" Value="0x0120"/>
+			<Line Type="bytes" Address="0x701CD2" Value="0x0120"/>
 		</PatchList>
 	</Metadata>
 
-	<!-- Sly Cooper and the Thievius Raccoonus (US) -->
+	<!-- Secret of Mana -->
 	<TitleID>
-		<ID>PCSA00096</ID>
+		<ID>PCSG01121</ID>
 	</TitleID>
-	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+	<Metadata Title="聖剣伝説2 シークレット オブ マナ"
+						Name="60FPS"
+						Author=""
+						Note="VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.03"
+						AppElf="eboot.bin"
+						NID="0x46A544CF">
+		<PatchList>
+			<Line Type="bytes" Address="0x3B8C38" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSE01153</ID>
+		<ID>PCSB01163</ID>
+	</TitleID>
+	<Metadata Title="Secret of Mana"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.03"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x3B8C38" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Sengo Muramasa DX: Guren no Kettou -->
+	<TitleID>
+		<ID>PCSG01104</ID>
+	</TitleID>
+	<Metadata Title="戦御村正DX-紅蓮の血統-"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xA4BBC202">
+		<PatchList>
+			<Line Type="bytes" Address="0x139298" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Senran Kagura Bon Appetit -->
+	<TitleID>
+		<ID>PCSE00471</ID>
+	</TitleID>
+	<Metadata Title="Senran Kagura Bon Appetit"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -487,22 +1290,37 @@
 						AppElf="eboot.bin"
 						NID="">
 		<PatchList>
-			<Line Type="bytes" Address="0x10C04C" Value="0x0120"/>
+			<Line Type="bytes" Address="0x112674" Value="0x0120"/>
 		</PatchList>
 	</Metadata>
 	<TitleID>
-		<ID>PCSA00095</ID>
+		<ID>PCSG00310</ID>
 	</TitleID>
-	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+	<Metadata Title="『デカ盛り 閃乱カグラ』本体パックＡ (半蔵・紅蓮)"
 						Name="60FPS"
 						Author=""
 						Note=""
 						PatchVer="1.0"
 						AppVer="1.00"
-						AppElf="Sly1.self"
-						NID="">
+						AppElf="eboot.bin"
+						NID="0xA438ECD8">
 		<PatchList>
-			<Line Type="bytes" Address="0x10C104" Value="0x0120"/>
+			<Line Type="bytes" Address="0x0F8614" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSG00311</ID>
+	</TitleID>
+	<Metadata Title="『デカ盛り 閃乱カグラ』本体パックＢ (月閃・蛇女)"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xE1DE7FC2">
+		<PatchList>
+			<Line Type="bytes" Address="0x1025DC" Value="0x0120"/>
 		</PatchList>
 	</Metadata>
 
@@ -604,6 +1422,70 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- Sly Cooper and the Thievius Raccoonus (EU) -->
+	<TitleID>
+		<ID>PCSF00269</ID>
+	</TitleID>
+	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x10C04C" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSF00338</ID>
+	</TitleID>
+	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="Sly1.self"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x10C04C" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Sly Cooper and the Thievius Raccoonus (US) -->
+	<TitleID>
+		<ID>PCSA00096</ID>
+	</TitleID>
+	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x10C04C" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSA00095</ID>
+	</TitleID>
+	<Metadata Title="Sly Cooper and the Thievius Raccoonus"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="Sly1.self"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x10C104" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Sly Cooper: Thieves in Time (EU) -->
 	<TitleID>
 		<ID>PCSF00156</ID>
@@ -642,11 +1524,181 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- Soul Sacrifice -->
+	<TitleID>
+		<ID>PCSC00039</ID>
+	</TitleID>
+	<Metadata Title="SOUL SACRIFICE™"
+						Name="オープニングを飛ばす"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x106A7FAE">
+		<PatchList>
+			<Line Type="bytes" Address="0xC7518" Value="B3EE0F8A"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Spy Hunter (EU) -->
+	<TitleID>
+		<ID>PCSB00166</ID>
+	</TitleID>
+	<Metadata Title="Spy Hunter"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0xE921E" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Spy Hunter (US) -->
+	<TitleID>
+		<ID>PCSE00068</ID>
+	</TitleID>
+	<Metadata Title="Spy Hunter"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0xE91DA" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Sword Art Online: Hollow Fragment -->
+	<TitleID>
+		<ID>PCSH00070</ID>
+	</TitleID>
+	<Metadata Title="Sword Art Online: Hollow Fragment"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.04"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x03BBF2" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSG00294</ID>
+	</TitleID>
+	<Metadata Title="ソードアート・オンライン ―ホロウ・フラグメント―"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.07"
+						AppElf="eboot.bin"
+						NID="0xE7F6BFF4">
+		<PatchList>
+			<Line Type="bytes" Address="0x03A048" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+	<TitleID>
+		<ID>PCSE00465</ID>
+		<ID>PCSB00618</ID>
+	</TitleID>
+	<Metadata Title="Sword Art Online: Hollow Fragment"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.02"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x03BBE2" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Toukiden 2: Free Alliances Version -->
+	<TitleID>
+		<ID>PCSG00834</ID>
+	</TitleID>
+	<Metadata Title="討鬼伝２ 共闘版"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xDA029E7E">
+		<PatchList>
+			<Line Type="bytes" Address="0x48EEEA" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Toukiden: Kiwami -->
+	<TitleID>
+		<ID>PCSG00379</ID>
+	</TitleID>
+	<Metadata Title="討鬼伝 極"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x91176D8B">
+		<PatchList>
+			<Line Type="bytes" Address="0xB18B0" Value="0x0121"/>
+			<Line Type="bytes" Address="0x2A26AE" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Toukiden: The Age of Demons -->
+	<TitleID>
+		<ID>PCSG00193</ID>
+	</TitleID>
+	<Metadata Title="討鬼伝"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x867FE307">
+		<PatchList>
+			<Line Type="bytes" Address="0x301BC" Value="0x0121"/>
+			<Line Type="bytes" Address="0x202CF4" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Toukiden: The Age of Demons (Demo) -->
+	<TitleID>
+		<ID>PCSG90078</ID>
+	</TitleID>
+	<Metadata Title="討鬼伝 体験版"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x925BE1D3">
+		<PatchList>
+			<Line Type="bytes" Address="0x2D550" Value="0x0121"/>
+			<Line Type="bytes" Address="0x1FF4A8" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Ukiyo no Nushi -->
 	<TitleID>
 		<ID>PCSG00480</ID>
 	</TitleID>
-	<Metadata Title="Ukiyo no Nushi"
+	<Metadata Title="憂世ノ浪士"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -656,6 +1708,23 @@
 						NID="0xF0C9262A">
 		<PatchList>
 			<Line Type="bytes" Address="0x2CD960" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Valkyrie Drive: Bhikkhuni -->
+	<TitleID>
+		<ID>PCSG00632</ID>
+	</TitleID>
+	<Metadata Title="VALKYRIE DRIVE -BHIKKHUNI-"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.08"
+						AppElf="eboot.bin"
+						NID="0x80279F81">
+		<PatchList>
+			<Line Type="bytes" Address="0x2B0A34" Value="0x0120"/>
 		</PatchList>
 	</Metadata>
 
@@ -829,6 +1898,94 @@
 		</PatchList>
 	</Metadata>
 
+	<!-- World of Final Fantasy -->
+	<TitleID>
+		<ID>PCSG00709</ID>
+	</TitleID>
+	<Metadata Title="ワールド オブ ファイナルファンタジー"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。VBlankの調整により、FPSを変更可能。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0xD6EC84EF">
+		<PatchList>
+			<Line Type="bytes" Address="0x58B740" Value="0x781C"/>
+			<Line Type="bytes" Address="0x58B74C" Value="0x781C"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- World of Final Fantasy (Dungeon Demo) -->
+	<TitleID>
+		<ID>PCSG90251</ID>
+	</TitleID>
+	<Metadata Title="WORLD OF FINAL FANTASY Dungeon Demo"
+						Name="60FPS"
+						Author="nishinji"
+						Note="ゲーム内のフレームレートを30から60に変更。"
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="0x5FA642E4">
+		<PatchList>
+			<Line Type="bytes" Address="0x58C0E8" Value="0x781C"/>
+			<Line Type="bytes" Address="0x58C0F4" Value="0x781C"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Ys Origin (ASIA) -->
+	<TitleID>
+		<ID>PCSH10049</ID>
+	</TitleID>
+	<Metadata Title="Ys Origin"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.00"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x1C9092" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Ys Origin (EU/US) -->
+	<TitleID>
+		<ID>PCSB01081</ID>
+		<ID>PCSE01033</ID>
+	</TitleID>
+	<Metadata Title="Ys Origin"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.02"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x1C8216" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
+	<!-- Ys VIII: Lacrimosa of Dana (ASIA) -->
+	<TitleID>
+		<ID>PCSH00297</ID>
+	</TitleID>
+	<Metadata Title="Ys VIII: Lacrimosa of Dana"
+						Name="60FPS"
+						Author=""
+						Note=""
+						PatchVer="1.0"
+						AppVer="1.02"
+						AppElf="eboot.bin"
+						NID="">
+		<PatchList>
+			<Line Type="bytes" Address="0x285834" Value="0x0120"/>
+		</PatchList>
+	</Metadata>
+
 	<!-- Ys VIII: Lacrimosa of Dana (EU/US) -->
 	<TitleID>
 		<ID>PCSB01128</ID>
@@ -851,7 +2008,7 @@
 	<TitleID>
 		<ID>PCSG00881</ID>
 	</TitleID>
-	<Metadata Title="Ys VIII: Lacrimosa of Dana"
+	<Metadata Title="イースVIII -Lacrimosa of DANA-"
 						Name="60FPS"
 						Author=""
 						Note=""
@@ -861,256 +2018,6 @@
 						NID="0xC2D25375">
 		<PatchList>
 			<Line Type="bytes" Address="0x285FD0" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Ys VIII: Lacrimosa of Dana (ASIA) -->
-	<TitleID>
-		<ID>PCSH00297</ID>
-	</TitleID>
-	<Metadata Title="Ys VIII: Lacrimosa of Dana"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.02"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x285834" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Oddworld: Munch's Oddysee HD -->
-	<TitleID>
-		<ID>PCSB00275</ID>
-		<ID>PCSE00369</ID>
-	</TitleID>
-	<Metadata Title="Oddworld: Munch's Oddysee HD"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.02"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x10ECEE" Value="t1_mov(1, 4 - 1)"/>
-			<Line Type="bytes" Address="0x269490" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Senran Kagura Bon Appetit -->
-	<TitleID>
-		<ID>PCSE00471</ID>
-	</TitleID>
-	<Metadata Title="Senran Kagura Bon Appetit"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x112674" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-	<TitleID>
-		<ID>PCSG00310</ID>
-	</TitleID>
-	<Metadata Title="Senran Kagura Bon Appetit"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="0xA438ECD8">
-		<PatchList>
-			<Line Type="bytes" Address="0x0F8614" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-	<TitleID>
-		<ID>PCSG00311</ID>
-	</TitleID>
-	<Metadata Title="Senran Kagura Bon Appetit"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="0xE1DE7FC2">
-		<PatchList>
-			<Line Type="bytes" Address="0x1025DC" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Spy Hunter (EU) -->
-	<TitleID>
-		<ID>PCSB00166</ID>
-	</TitleID>
-	<Metadata Title="Spy Hunter"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0xE921E" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Spy Hunter (US) -->
-	<TitleID>
-		<ID>PCSE00068</ID>
-	</TitleID>
-	<Metadata Title="Spy Hunter"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0xE91DA" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Sword Art Online: Hollow Fragment -->
-	<TitleID>
-		<ID>PCSH00070</ID>
-	</TitleID>
-	<Metadata Title="Sword Art Online: Hollow Fragment"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.04"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x03BBF2" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-	<TitleID>
-		<ID>PCSG00294</ID>
-	</TitleID>
-	<Metadata Title="Sword Art Online: Hollow Fragment"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.07"
-						AppElf="eboot.bin"
-						NID="0xE7F6BFF4">
-		<PatchList>
-			<Line Type="bytes" Address="0x03A048" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-	<TitleID>
-		<ID>PCSE00465</ID>
-		<ID>PCSB00618</ID>
-	</TitleID>
-	<Metadata Title="Sword Art Online: Hollow Fragment"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.02"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x03BBE2" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Secret of Mana -->
-	<TitleID>
-		<ID>PCSG01121</ID>
-	</TitleID>
-	<Metadata Title="Secret of Mana"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.03"
-						AppElf="eboot.bin"
-						NID="0x46A544CF">
-		<PatchList>
-			<Line Type="bytes" Address="0x3B8C38" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-	<TitleID>
-		<ID>PCSE01153</ID>
-		<ID>PCSB01163</ID>
-	</TitleID>
-	<Metadata Title="Secret of Mana"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.03"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x3B8C38" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Soul Sacrifice -->
-	<TitleID>
-		<ID>PCSC00039</ID>
-	</TitleID>
-	<Metadata Title="Soul Sacrifice"
-						Name="Skip intro"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="0x106A7FAE">
-		<PatchList>
-			<Line Type="bytes" Address="0xC7518" Value="B3EE0F8A"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Ys Origin (EU/US) -->
-	<TitleID>
-		<ID>PCSB01081</ID>
-		<ID>PCSE01033</ID>
-	</TitleID>
-	<Metadata Title="Ys Origin"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.02"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x1C8216" Value="0x0120"/>
-		</PatchList>
-	</Metadata>
-
-	<!-- Ys Origin (ASIA) -->
-	<TitleID>
-		<ID>PCSH10049</ID>
-	</TitleID>
-	<Metadata Title="Ys Origin"
-						Name="60FPS"
-						Author=""
-						Note=""
-						PatchVer="1.0"
-						AppVer="1.00"
-						AppElf="eboot.bin"
-						NID="">
-		<PatchList>
-			<Line Type="bytes" Address="0x1C9092" Value="0x0120"/>
 		</PatchList>
 	</Metadata>
 
